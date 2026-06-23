@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="head">Student Percentage Calculator</h1>
+    <div class="border">
+    <div class="instruction">
+        <h1>Percentage Calculator</h1>
+        <h4>Instructions:</h4>
+        <ol>
+            <li>Enter marks for all the subjects.</li>
+            <li>Marks out of 100.</li>
+        </ol>
+    </div>
+    <div class="marks">
+        <h1>Enter Your Marks</h1>
+        <input type="number" placeholder="sub1" id="num1"><br>
+        <input type="number" placeholder="sub2" id="num2"><br>
+        <input type="number" placeholder="sub3" id="num3"><br>
+        <input type="number" placeholder="sub4" id="num4"><br>
+        <input type="number" placeholder="sub5" id="num5"><br>
+        <input type="number" placeholder="sub6" id="num6"><br>
+        <button onclick="addmarks()">Calculate</button>
+    </div>
+    <div>
+        <h2>Total</h2>
+        <div id="total"></div>
+        <h2>Percentage</h2>
+        <div id="percent"></div>
+        <h2>Result</h2>
+        <div id="result"></div>
+
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
